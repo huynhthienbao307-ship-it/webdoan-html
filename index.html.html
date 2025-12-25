@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IOT Smart Dispenser - Giải Pháp Rửa Tay Thông Minh</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f0f0f0; color: #333; }
+        h1, h2, h3 { color: #007bff; text-align: center; }
+        section { margin: 40px auto; max-width: 1200px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .components { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .component { text-align: center; }
+        .component img { width: 150px; height: auto; border: 1px solid #ddd; border-radius: 8px; }
+        ul { text-align: left; max-width: 800px; margin: 20px auto; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .gallery img { width: 100%; height: auto; border-radius: 8px; }
+        .illustrations { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin: 20px 0; }
+        .illustration { text-align: center; max-width: 400px; }
+        .illustration img { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        
+        /* Phần hero mới - giống hình 2: nền tối hơn, overlay, text lớn màu xanh dương */
+        .hero {
+            position: relative;
+            background: linear-gradient(rgba(0, 44, 88, 0.7), rgba(0, 44, 88, 0.7)), url('https://www.contenthubext.kimberly-clark.com/Content/Public/204523179_m.jpg') center/cover no-repeat;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        .hero h1 {
+            font-size: 4em;
+            margin: 0;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            color: #00aaff;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin: 20px 0 0;
+            color: white;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+        }
+        .hero-credit {
+            position: absolute;
+            bottom: 10px;
+            right: 20px;
+            font-size: 0.8em;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 30px auto; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .mission { background: #e9f7ff; padding: 30px; border-left: 5px solid #007bff; margin: 30px 0; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .mission h3 { margin-top: 0; }
+        .mission p { font-size: 1.1em; line-height: 1.6; }
+        .mission-images { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 20px; }
+        .mission-images img { max-width: 300px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .architecture-img { text-align: center; margin: 30px 0; }
+        .architecture-img img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        footer { text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+
+    <section class="hero">
+        <h1>IOT SMART DISPENSER</h1>
+        <h2>GIẢI PHÁP RỬA TAY THÔNG MINH</h2>
+       
+    </section>
+
+    <!-- Phần 1: Tổng quan dự án (không còn video, hình ảnh tiếng Việt) -->
+    <section>
+        <h2>Tổng quan dự án</h2>
+        <p><strong>Thực trạng:</strong> Trong bối cảnh dịch bệnh và nhu cầu vệ sinh cao, việc rửa tay tự động trở nên thiết yếu.</p>
+
+        
+
+        <div class="gallery">
+            <div>
+                <img src="https://image.tinnhanhchungkhoan.vn/w660/Uploaded/2025/pwvolcvo/2022_01_14/iot-8685.jpg" alt="Thách thức quản lý IoT">
+                <p>Thách thức trong quản lý IoT</p>
+            </div>
+            <div>
+                <img src="https://amis.misa.vn/wp-content/uploads/2023/10/tong-quan-quy-trinh-quan-ly-vat-tu.jpg" alt="Khó khăn giám sát vật tư">
+                <p>Khó khăn trong giám sát vật tư</p>
+            </div>
+            <div>
+                <img src="https://www.vinmec.com/static/uploads/large_20190322_111259_170239_Quy_Trinh_Rua_Tay_1_max_1800x1800_jpeg_dbc0a05251.jpg" alt="Rửa tay đúng cách theo Bộ Y tế">
+                <p>Lắng nghe người dùng thực tế</p>
+            </div>
+            <div>
+                <img src="https://aeonmall-long-bien.com.vn/wp-content/uploads/2021/08/20190322_111259_170239_quy-trinh-rua-tay-1.max-1800x1800-1.png" alt="Poster quy trình rửa tay">
+                <p>Thiếu dữ liệu và cảnh báo</p>
+            </div>
+            <div>
+                <img src="https://benhvienphuongdong.vn/public/uploads/2021/12/quy-trinh-rua-tay-dung-cach.jpg" alt="Rửa tay đúng cách phòng bệnh">
+                <p>Bảo vệ Zone không Cộng đồng</p>
+            </div>
+            <div>
+                <img src="https://bkaii.com.vn/images/vong-tay-thong-minh.jpg" alt="Ứng dụng IoT trong y tế">
+                <p>Tự động hóa quy trình kiểm tra</p>
+            </div>
+            <div>
+                <img src="https://uwebristol.edu.vn/wp-content/uploads/Thiet-ke-chua-co-ten-6.png" alt="IoT trong đời sống hàng ngày">
+                <p>Tối ưu hóa nguồn lực và dữ liệu</p>
+            </div>
+        </div>
+        <div class="mission">
+            <h3>Sứ mệnh dự án</h3>
+            <p>Giảm thiểu tiếp xúc trực tiếp, hạn chế lây lan dịch bệnh thông qua giải pháp rửa tay tự động không chạm, góp phần bảo vệ sức khỏe cộng đồng và nâng cao ý thức vệ sinh trong bối cảnh đại dịch và cuộc sống hàng ngày.</p>
+            <p><strong>Tầm nhìn:</strong> Trở thành giải pháp vệ sinh thông minh phổ biến, góp phần xây dựng môi trường sống an toàn và bền vững hơn nhờ công nghệ IoT.</p>
+
+            <div class="mission-images">
+                <img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/251/524/products/may-rua-tay-tu-dong-min.jpg?v=1669914669697" alt="Máy rửa tay tự động không chạm">
+                <img src="https://cdn.tgdd.vn//News/1515203//top-may-rua-tay-tu-dong-chat-luong-nhat-2-730x452.jpg" alt="Máy rửa tay tự động chất lượng">
+                <img src="https://comlink.cdn.vccloud.vn/wp-content/uploads/2025/06/Loi-ich-khi-dung-IoT-kiem-soat-nhiem-khuan-1024x538.webp" alt="Hệ thống IoT kiểm soát nhiễm khuẩn">
+                <img src="https://hungvuongvn.com/uploads/images/z6737166109808-a2903abc43e5fd3407869b768c5642c9.jpg" alt="IoT bền vững môi trường sống an toàn">
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 2: Mô hình kiến trúc IoT (video di chuyển vào cuối phần này) -->
+    <section>
+        <h2>Mô hình kiến trúc IoT</h2>
+
+        <div class="architecture-img">
+            <img src="https://savvycom.vn/wp-content/uploads/2023/08/5-Ung-Dung-Cua-IoT-Trong-Doi-Song-Khong-Phai-Ai-Cung-Biet.jpg" alt="IoT trong đời sống hàng ngày và y tế">
+            <p>IoT hỗ trợ vệ sinh và sức khỏe cộng đồng</p>
+        </div>
+
+        <div class="architecture-img">
+            <img src="https://www.elcom.com.vn/storage/uploads/images/WqgKOAjSvMQiBM2W1bTGELz0vFG5bV8cFmQ5RYae.jpg" alt="Ứng dụng IoT trong chăm sóc sức khỏe">
+            <p>Mô hình giám sát vệ sinh tay bằng IoT</p>
+        </div>
+
+        <h3>Lớp thiết bị đầu cuối</h3>
+        <p><strong>Thành phần:</strong></p>
+        <div class="components">
+            <div class="component">
+                <img src="https://m.media-amazon.com/images/I/61MDW+U+rvL._AC_UF894,1000_QL80_.jpg" alt="Bảng phát triển ESP32">
+                <p>Bảng phát triển ESP32</p>
+            </div>
+            <div class="component">
+                <img src="https://cdn.shopify.com/s/files/1/0300/6424/6919/files/SG90-Servo-Motor_600x600.jpg?v=1617260812" alt="Servo SG90">
+                <p>Servo SG90</p>
+            </div>
+            <div class="component">
+                <img src="https://www.makerfabs.com/media/catalog/product/cache/5082619e83af502b1cf28572733576a0/h/c/hc-sr04_ultrasonic_range_measurement_module_2.jpg" alt="Cảm biến siêu âm HC-SR04">
+                <p>Cảm biến siêu âm HC-SR04</p>
+            </div>
+            <div class="component">
+                <img src="https://m.media-amazon.com/images/I/61p2Kr8vj+L._AC_UF1000,1000_QL80_.jpg" alt="Động cơ DC">
+                <p>Động cơ DC</p>
+            </div>
+            <div class="component">
+                <img src="https://storage.googleapis.com/gd-prod/images/f4f4bc5f-904a-4b61-972f-c403bc060679.799a99c1196c2fd4.webp" alt="Google Cloud">
+                <p>Google Cloud</p>
+            </div>
+        </div>
+
+        <h3>Lớp truyền thông</h3>
+        <p><strong>Thành phần:</strong> Sử dụng Module Wi-Fi tích hợp và giao thức MQTT qua Broker Wi-Fi.</p>
+        <p><strong>Vai trò:</strong> Thu thập và truyền dữ liệu từ thiết bị đầu cuối về trung tâm.</p>
+
+        <h3>Lớp ứng dụng</h3>
+        <p><strong>Thành phần:</strong> Nền tảng Cloud (ThingsBoard/Fireboard) hoặc Dashboard địa phương.</p>
+        <div class="components">
+            <div class="component">
+                <img src="https://img.thingsboard.io/user-guide/dashboards/overview/dashboard-introduction-ce.png" alt="ThingsBoard Dashboard">
+                <p>ThingsBoard Dashboard</p>
+            </div>
+            <div class="component">
+                <img src="http://nodered.org/images/dashboarde.png" alt="Node-RED Dashboard">
+                <p>Node-RED Dashboard</p>
+            </div>
+        </div>
+        <p><strong>Vai trò:</strong> Lưu trữ, phân tích dữ liệu và cung cấp giao diện trực quan.</p>
+
+        <!-- Video di chuyển vào cuối phần này -->
+        <p>Dưới đây là video demo thực tế một máy rửa tay thông minh không chạm sử dụng ESP32, minh họa ứng dụng của kiến trúc IoT:</p>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/pZWy4Xpxm1g" title="DIY Touchless Soap Dispenser Using ESP32" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- Phần 3: Điểm mạnh công nghệ (giữ nguyên vì ít có tiếng Anh rõ ràng) -->
+    <section>
+        <h2>Điểm mạnh công nghệ</h2>
+        <p>Lợi thế nổi bật trong việc sử dụng công nghệ IoT, giúp tối ưu hóa quy trình và nâng cao hiệu quả.</p>
+
+        <h3>Chiến lược tiết kiệm năng lượng</h3>
+        <div class="illustrations">
+            <div class="illustration">
+                <img src="https://lastminuteengineers.com/wp-content/uploads/2019/12/Tutorial-ESP32-Sleep-Modes-Modem-Sleep-Light-Sleep-Deep-Sleep-Hibernation-Their-Power-Consumption.png" alt="Chế độ sleep mode tiết kiệm pin">
+                <p>Chế độ sleep mode giúp giảm tiêu thụ năng lượng đáng kể</p>
+            </div>
+            <div class="illustration">
+                <img src="https://www.iot-now.com/wp-content/uploads/2023/07/IoT-Solar-System.jpg" alt="Năng lượng mặt trời cho thiết bị IoT">
+                <p>Sử dụng pin mặt trời hoặc nguồn thấp công suất</p>
+            </div>
+            <div class="illustration">
+                <img src="https://wiot-group.com/storage/3037/conversions/IoT-Technology---Energy-Harvesting-responsive.webp" alt="Energy harvesting trong IoT">
+                <p>Công nghệ thu hoạch năng lượng bền vững</p>
+            </div>
+        </div>
+
+        <ul>
+            <li>Hệ thống tự động tắt/mở thiết bị khi không sử dụng.</li>
+            <li>Sử dụng năng lượng pin mặt trời hoặc nguồn thấp công suất.</li>
+            <li>Vận hành ở chế độ sleep mode khi không có hoạt động.</li>
+        </ul>
+
+        <h3>Hệ thống Quản lý & Cảnh báo thông minh</h3>
+        <div class="illustrations">
+            <div class="illustration">
+                <img src="https://www.iconnetworks.com/uploads/1/2/3/9/123912536/alert-notification-options_6.png" alt="Các kênh thông báo cảnh báo">
+                <p>Đa dạng kênh thông báo (email, SMS, app...)</p>
+            </div>
+            <div class="illustration">
+                <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-025-13465-7/MediaObjects/41598_2025_13465_Fig1_HTML.png" alt="Hệ thống cảnh báo thời gian thực IoT">
+                <p>Cảnh báo tự động thời gian thực khi lượng dung dịch thấp hoặc lỗi thiết bị</p>
+            </div>
+        </div>
+
+        <p>Cảnh báo tự động khi lượng dung dịch thấp hoặc lỗi thiết bị.</p>
+    </section>
+
+    <footer>
+        <footer>
+        <h3>© 2025 DỰ ÁN IOT SMART DISPENSER Đồ án Nhóm</h3>
+        <div class="footer-info">
+            <div class="footer-left">
+                <p><strong>Trường công nghệ Thông tin & Truyền thông Việt - Hàn (VKU)</strong></p>
+                <p>Khoa Kỹ thuật Máy tính & Điện tử</p>
+            </div>
+            <div class="footer-right">
+                <p>Email: hungdn.25ns@vku.udn.vn</p>
+                <p>Email: baoht.25ns@vku.udn.vn</p>
+                <p>Hotline: +84 344 649 429</p>
+            </div>
+        </div>
+        <p class="footer-note">Lưu ý: Đây là sản phẩm thử nghiệm phục vụ mục đích học tập, không có giá trị thay thế tư vấn pháp lý chuyên nghiệp.</p>
+    </footer>
+    </footer>
+
+</body>
+</html>
